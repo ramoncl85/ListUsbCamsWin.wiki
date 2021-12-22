@@ -12,25 +12,25 @@ With that said, we proceed with the interesting...
 
 
 
-## STEP 1: DOWNLOAD THE "FFMPEG" APP
+### STEP 1: DOWNLOAD THE "FFMPEG" APP
 
 1.- Go to the site "https://ffmpeg.org/download.html"
 2.- Click on “Windows” → “Windows builds from gyan.dev” → “git” → “ffmpeg-git-full.7z”.
 
-STEP 2: INSTALL "FFMPEG"
+### STEP 2: INSTALL "FFMPEG"
 
 1.- Extract the file, rename the folder with “ffmpeg” and move it to “C:\”.
 2.- Open the "system variables" panel.
 3.- Click on "Environment variables" → "path" → "edit".
 4.- Make a new variable with the path "C:\ffmpeg\bin" and accept.
 
-STEP 3: VERIFY THAT THE APPLICATION IS CORRECTLY INSTALLED
+### STEP 3: VERIFY THAT THE APPLICATION IS CORRECTLY INSTALLED
 
 1.- Write in Powershell "ffmpeg -version".
 2.- Write in Powershell "ffmpeg -list_devices true -f dshow -i dummy"
 With this instruction you obtain the list of connected video devices. However, they are not linked to a physical port address, only to an instanceID, which does not remain fixed when restarting the PC, adding a new device, or removing it.
 
-STEP 4: LINK AN INSTANCE ID TO A PORT ADDRESS
+### STEP 4: LINK AN INSTANCE ID TO A PORT ADDRESS
 
 1.- For this task we use the following Powershell instruction:
 “Get-PnpDeviceProperty -InstanceId 'USB\VID...000' | Where-Object { $_.KeyName -match '^DEVPKEY_Device_LocationInfo' } | Select-Object -Property Data"

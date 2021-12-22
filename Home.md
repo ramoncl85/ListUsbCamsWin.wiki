@@ -14,7 +14,7 @@ With that said, we proceed with the interesting...
 
 ### STEP 1: DOWNLOAD THE "FFMPEG" APP
 
-1.- Go to the site "https://ffmpeg.org/download.html"
+1.- Go to the site "https://ffmpeg.org/download.html".
 2.- Click on “Windows” → “Windows builds from gyan.dev” → “git” → “ffmpeg-git-full.7z”.
 
 ### STEP 2: INSTALL "FFMPEG"
